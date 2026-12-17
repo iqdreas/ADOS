@@ -46,7 +46,7 @@ Je nach Linux-Distribution können Paketnamen abweichen.
 Repository herunterladen:
 
 ```bash
-git clone https://github.com/Higer23/ADOS.git
+git clone https://github.com/iqdreas/ADOS.git
 cd ADOS
 ```
 
