@@ -1,3 +1,7 @@
+# Notizen
+
+Alles funktioniert und eine Windows version wird gemacht damit das Projekt auch in Microsoft(R) Windows(R) im zusammenhang von Higer23 geht.
+
 # ADOS – Ein kleines 32-Bit-Betriebssystem
 
 ADOS ist ein Lernprojekt für die Entwicklung eines eigenen Betriebssystem-Kernels. Es startet über **GRUB 2 / Multiboot2**, verwendet einen selbst geschriebenen Kernel in **C** und **x86-Assembly** und stellt eine textbasierte Shell bereit.
